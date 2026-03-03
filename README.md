@@ -43,4 +43,3 @@ Windows:
 ```sh
 python main.py
 ```
->>>>>>> 69a8e81 (reupload from original repo)
